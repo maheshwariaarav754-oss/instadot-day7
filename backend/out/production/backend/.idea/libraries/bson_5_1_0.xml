@@ -1,0 +1,11 @@
+<component name="libraryTable">
+  <library name="bson-5.1.0">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../../../Inventory Managment System/lib/bson-5.1.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../Inventory Managment System/lib/mongodb-driver-core-5.1.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../../../Inventory Managment System/lib/mongodb-driver-sync-5.1.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

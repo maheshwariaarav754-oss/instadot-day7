@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Inventory Management System</h1>
+        <p>Simple Java Full Stack Internship Project</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#footer">Footer</a>
+    </nav>
+
+    <main id="home">
+        <section id="products" class="product-section">
+            <h2>Product Section</h2>
+
+            <form id="productForm">
+                <p id="errorMessage"></p>
+                <label for="productName">Product Name</label>
+                <input type="text" id="productName" placeholder="Enter product name">
+
+                <label for="quantity">Quantity</label>
+                <input type="number" id="quantity" placeholder="Enter quantity">
+
+                <label for="price">Price</label>
+                <input type="number" id="price" placeholder="Enter price">
+
+                <button type="submit">Add Product</button>
+            </form>
+
+            <h3>Added Products</h3>
+            <ul id="productList"></ul>
+
+            <p id="totalValue">Total Inventory Value: Rs. 0.00</p>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>Inventory Management System - Beginner Internship Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
